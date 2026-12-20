@@ -1,2 +1,2 @@
-# Design-and-Implementation-of-4-4-RAM-Using-Discrete-Digital-Logic-ICs-
+# Design-and-Implementation-of-4 X 4-RAM-Using-Discrete-Digital-Logic-ICs-
 This project focuses on the design and implementation of a 4 × 4 Random Access Memory (RAM) using discrete digital logic integrated circuits (ICs). The main objective is to understand the basic working principle of memory organization, data storage, address selection, and data retrieval without using a microcontroller, Arduino, or FPGA.
